@@ -1,0 +1,51 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin_panel/
+Disallow: /teacher_panel/
+Disallow: /student_panel/
+Disallow: /parent_panel/
+Disallow: /owner_panel/
+Disallow: /superadmin/
+Disallow: /assets/
+Disallow: /vendor/
+Disallow: /database/
+Disallow: /errors/
+Disallow: /extras/
+Disallow: /shared/
+Disallow: /archived/
+
+# Disallow specific file types
+Disallow: *.sql
+Disallow: *.log
+Disallow: *.txt
+Disallow: *.md
+Disallow: *.json
+Disallow: *.lock
+
+# Disallow upload directories
+Disallow: /adminUploads/
+Disallow: /studentUploads/
+Disallow: /teacherUploads/
+Disallow: /schoolUploads/
+Disallow: /notesUploads/
+Disallow: /noticeUploads/
+Disallow: /syllabusUploads/
+
+# Allow important pages
+Allow: /index.php
+Allow: /about.php
+Allow: /features.php
+Allow: /pricing.php
+Allow: /contact.php
+Allow: /login.php
+Allow: /privacy.php
+Allow: /terms.php
+Allow: /support.php
+
+# Sitemap location
+Sitemap: https://www.brightfuturesms.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
